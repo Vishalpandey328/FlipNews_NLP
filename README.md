@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=FlipItNews%20NLP&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI-powered%20News%20Article%20Classification&descAlignY=60&descSize=18" width="100%" alt="FlipItNews NLP project banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=FlipItNews%20NLP&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=%20News%20Article%20Classification&descAlignY=60&descSize=18" width="100%" alt="FlipItNews NLP project banner"/>
 
 <h1>📰 FlipItNews | News Article Classification</h1>
 
